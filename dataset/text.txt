@@ -1,0 +1,12 @@
+deep learning is very powerful
+deep learning is used in artificial intelligence
+machine learning is a subset of artificial intelligence
+neural networks are inspired by the human brain
+lstm is used for sequence prediction
+rnn is useful for text generation
+deep learning models can learn complex patterns
+python is popular for machine learning
+tensorflow is a deep learning framework
+artificial intelligence is transforming industries
+data science uses machine learning techniques
+natural language processing uses recurrent neural networks
